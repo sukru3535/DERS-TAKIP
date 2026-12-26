@@ -1,6 +1,6 @@
 {
-  "name": "Ders Takip",
-  "short_name": "Ders Takip",
+  "name": "İzDers",
+  "short_name": "İzDers",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -26,6 +26,11 @@
       "name": "Hızlı kayıt",
       "short_name": "Kayıt",
       "url": "./?git=kayit"
+    },
+    {
+      "name": "Deneme ekle",
+      "short_name": "Deneme",
+      "url": "./?git=deneme"
     },
     {
       "name": "Sayacı aç",

@@ -1,5 +1,5 @@
-// Ders Takip: internetsiz çalışma için önbellek. İnternet varken her zaman en yeni sürümü alır.
-const AD = "ders-takip-v10";
+// İzDers: internetsiz çalışma için önbellek. İnternet varken her zaman en yeni sürümü alır.
+const AD = "izders-v18";
 const DOSYALAR = ["./", "./index.html", "./manifest.webmanifest", "./tanitim.html"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(AD).then(c => c.addAll(DOSYALAR))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
